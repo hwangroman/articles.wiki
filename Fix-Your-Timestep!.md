@@ -1,6 +1,6 @@
 Since, Gaffer on Games site is down in the moment, and the only way to access the articles was through a slow web archive, I'm copying the article here for faster and easier access. Might be useful for other people as well.
 
-The original article is located [http://gafferongames.com/game-physics/fix-your-timestep/](here). I will put down the page once the 'Gaffer on Games' site is up again.
+The original article is located [here](http://gafferongames.com/game-physics/fix-your-timestep/). I will put down the page once the 'Gaffer on Games' site is up again.
 
 # Introduction
 Hello, I’m Glenn Fiedler and welcome to the second article in my series on Game Physics.
